@@ -1,48 +1,201 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Auditoría digital de Ascensores Tesla: visibilidad en Google, búsqueda con IA y oportunidades de captación local.">
-  <meta name="theme-color" content="#ffffff">
-  <title>Auditoría digital · Ascensores Tesla</title>
-  <link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
-  <style>
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; font-family: 'DM Sans', sans-serif; color: #3a3a3a; }
-    a { color: #C4155A; }
-    a:hover { color: #8f0f42; }
-    img { max-width: 100%; }
-    section[id], section { scroll-margin-top: 20px; }
-    @media (max-width: 760px) {
-      header { padding: 18px 22px !important; }
-      header > div { align-items: flex-start !important; flex-direction: column !important; }
-      header nav { width: 100%; gap: 16px !important; }
-      header nav img { margin-left: auto; height: 42px !important; }
-      header > div > img { height: 44px !important; }
-      section { padding: 64px 22px !important; }
-      section h1 { font-size: clamp(36px, 9vw, 48px) !important; }
-      section h2 { font-size: clamp(28px, 7vw, 34px) !important; }
-      section h3 { overflow-wrap: anywhere; }
-      table { min-width: 680px !important; }
-    }
-    @media (max-width: 420px) {
-      header nav { font-size: 13px !important; }
-      section { padding-left: 18px !important; padding-right: 18px !important; }
-      section p { font-size: 15px !important; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Auditoría digital · Ascensores Tesla</title>
+<meta name="claude:search" content="Landing interactiva de propuesta comercial de Serseo, agencia de marketing digital, para Ascensores Tesla. Resume una auditoría digital (Google Maps, web, búsqueda con IA y anuncios) y permite elegir servicios y calcular una estimación. Estilo motion graphics con animaciones, degradados magenta y naranja.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Roboto:wght@300;400;500;700&display=swap">
+<style>
+:root{--bg:#fff;--fg:#2f2f33;--mut:#5b5f6b;--card:#fff;--line:#dde2ea;--tint:#fff0f6;--pink:#E61E6E;--pt:#E61E6E;--org:#F39200;--ot:#B35F00;--g:linear-gradient(90deg,#E61E6E,#EE563B 55%,#F39200);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14121a;--fg:#ececf1;--mut:#a9adbb;--card:#1d1a26;--line:#363147;--tint:#2a1522;--pt:#FF6AA2;--ot:#F39200}}
+:root[data-theme="dark"]{--bg:#14121a;--fg:#ececf1;--mut:#a9adbb;--card:#1d1a26;--line:#363147;--tint:#2a1522;--pt:#FF6AA2;--ot:#F39200}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 Roboto,system-ui,sans-serif;overflow-x:hidden}
+a{color:var(--pt)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;height:4px;background:var(--g);transform:scaleX(0);transform-origin:left;z-index:50}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:20px 0}
+header img.lg{height:clamp(42px,7vw,64px);width:auto}
+.gchip{background:#fff;border-radius:14px;padding:0 8px;display:flex}
+.gchip img{height:clamp(72px,11vw,104px);width:auto;margin:-6px 0}
+.gl{height:4px;background:var(--g);border-radius:2px;transform:scaleX(1)}
+.js .gl{transform:scaleX(0);transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.js .gl.in{transform:scaleX(1)}
+.hero{position:relative;overflow:hidden;padding:48px 0 72px}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.35;z-index:0;animation:float 14s ease-in-out infinite alternate}
+.b1{width:420px;height:420px;background:#E61E6E;top:-120px;right:-80px}
+.b2{width:320px;height:320px;background:#F39200;bottom:-100px;left:-60px;animation-duration:18s}
+.b3{width:220px;height:220px;background:#EE563B;top:40%;left:45%;animation-duration:11s}
+@keyframes float{to{transform:translate(-60px,50px) scale(1.25) rotate(25deg)}}
+.hero .wrap{position:relative;z-index:1}
+.meta{display:flex;gap:10px 22px;flex-wrap:wrap;font-size:15px;margin:28px 0 8px}
+.meta b{color:var(--pt)}
+h1{font-weight:300;font-size:clamp(30px,6vw,60px);line-height:1.1;letter-spacing:.06em;margin:24px 0 28px;text-transform:uppercase}
+h1 .w{display:inline-block;overflow:hidden;vertical-align:top;margin-right:.28em}
+h1 .w i{display:inline-block;font-style:normal}
+.js h1 .w i{transform:translateY(110%);transition:transform .9s cubic-bezier(.2,.9,.2,1);transition-delay:calc(var(--i)*.09s + .2s)}
+.js h1.in .w i{transform:none}
+h2{font-weight:700;font-size:15px;letter-spacing:.14em;color:var(--pt);margin:0 0 20px;text-transform:uppercase}
+.lead{font-size:clamp(18px,2.4vw,22px);max-width:760px;margin:0 0 36px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.st b{display:block;font:700 44px/1 'DM Sans',sans-serif;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.st span{font-size:15px;color:var(--mut)}
+.tick{overflow:hidden;background:var(--g);color:#1b1b1b;padding:12px 0;font:700 14px 'DM Sans',sans-serif;letter-spacing:.14em;white-space:nowrap}
+.tick div{display:inline-block;animation:mq 28s linear infinite}
+.tick:hover div{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+section.s{padding:72px 0}
+.card{display:flex;gap:28px;align-items:flex-start;border:1.5px solid var(--line);background:var(--card);border-radius:16px;padding:28px 32px;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(230,30,110,.14)}
+.card svg{flex:none;width:64px;height:64px;fill:none;stroke:var(--org);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.dr{stroke-dasharray:1;stroke-dashoffset:0}
+.js .dr{stroke-dashoffset:1}
+.js .in .dr,.js .dr.in{stroke-dashoffset:0;transition:stroke-dashoffset 1.6s ease .2s}
+.card h3{margin:0 0 8px;color:var(--pt);font-size:19px}
+.card p{margin:0 0 10px}
+.card p:last-child{margin:0}
+.pk{color:var(--pt);font-weight:700}
+.ops{margin-top:36px}
+.op{display:flex;gap:16px;align-items:flex-start;margin-bottom:18px}
+.bd{flex:none;width:32px;height:32px;border-radius:50%;background:var(--g);color:#111;font:700 15px/32px 'DM Sans';text-align:center}
+.js .bd{transform:scale(0)}
+.js .in .bd{animation:pop .6s cubic-bezier(.3,1.6,.5,1) forwards;animation-delay:calc(var(--d,0)*1s + .3s)}
+@keyframes pop{to{transform:scale(1)}}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.tab{font:700 15px 'DM Sans',sans-serif;border:2px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:11px 22px;min-height:44px;cursor:pointer;transition:all .25s}
+.tab:hover{border-color:var(--pink)}
+.tab[aria-selected="true"]{background:var(--g);border-color:transparent;color:#111}
+.panel{animation:swap .5s cubic-bezier(.2,.9,.2,1)}
+@keyframes swap{from{opacity:0;transform:translateY(18px)}}
+.tb{display:grid;grid-template-columns:1fr 1.7fr 1.4fr;gap:0 20px;font-family:'DM Sans',sans-serif;font-size:16px}
+.tb .h{background:var(--g);color:#111;font-weight:700;padding:12px 20px;border-radius:12px}
+.tb>div{padding:16px 20px}
+.tb .a{color:var(--pt);font-weight:700;border-top:1px solid var(--line)}
+.tb .c{border-top:1px solid var(--line)}
+.tb .r:hover,.tb .r:hover~*{}
+.row{display:contents}
+.row>div{transition:background .25s}
+.row:hover>div{background:var(--tint)}
+.svs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.sw{display:flex;flex-direction:column;gap:10px}
+.sv{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:10px;flex:1;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:24px;transition:all .3s;position:relative}
+.sv:hover{transform:translateY(-4px)}
+.sv:focus-visible{outline:3px solid var(--org);outline-offset:3px}
+.sv[aria-pressed="true"]{border-color:var(--pink);background:var(--tint);box-shadow:0 12px 30px rgba(230,30,110,.2)}
+.sv b{color:var(--pt);font:700 18px/1.3 Roboto}
+.sv .p{align-self:flex-start;background:var(--g);color:#111;font:700 20px 'DM Sans';padding:4px 14px;border-radius:999px;margin-top:auto}
+.sv .ck{position:absolute;top:16px;right:16px;width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:700;color:transparent;transition:all .3s}
+.sv[aria-pressed="true"] .ck{background:var(--pink);border-color:var(--pink);color:#fff;transform:rotate(360deg)}
+.step{display:flex;align-items:center;gap:12px;font-size:15px}
+.step button{width:44px;height:44px;border-radius:50%;border:2px solid var(--pink);background:var(--card);color:var(--pt);font-size:22px;font-weight:700;cursor:pointer}
+.est{margin-top:28px;border-radius:18px;background:#1c1424;color:#fff;padding:28px 32px;display:flex;gap:28px 56px;flex-wrap:wrap;align-items:center;justify-content:space-between;position:relative;overflow:hidden}
+.est:before{content:"";position:absolute;inset:auto -40px -60px auto;width:220px;height:220px;border-radius:50%;background:var(--g);opacity:.35;filter:blur(30px);animation:float 9s ease-in-out infinite alternate}
+.est>*{position:relative}
+.est small{display:block;color:#d6d3df;font-size:14px}
+.est .n{font:700 clamp(28px,4.5vw,40px)/1.1 'DM Sans'}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:999px;background:var(--g);color:#111;font:700 16px 'DM Sans';text-decoration:none;transition:transform .25s}
+.btn:hover{transform:scale(1.05)}
+.note{font-size:14px;color:var(--mut);margin-top:14px}
+footer{padding:0 0 48px;text-align:center}
+footer p{font:400 15px 'DM Sans';letter-spacing:.08em;margin:28px 0 0}
+footer a{text-decoration:none}
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d,0)*1s)}
+.js .rv.in{opacity:1;transform:none}
+@media (max-width:760px){.card{flex-direction:column;padding:22px}.tb{display:block}.tb .h{display:none}.row{display:block;border-top:1px solid var(--line);padding:10px 0}.tb>div,.row>div{padding:4px 12px;border:0}.row .b:before{content:"Situación: ";font-weight:700;color:var(--mut)}.row .c:before{content:"Oportunidad: ";font-weight:700;color:var(--mut)}.tb .a{border:0}}
+@media (prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv,.js h1 .w i,.js .bd,.js .gl{opacity:1;transform:none}.js .dr{stroke-dashoffset:0}}
+</style>
 </head>
 <body>
-<div style="font-family:'DM Sans',sans-serif;color:#3a3a3a;background:#fff">
-<header style="padding:24px 64px;border-bottom:1px solid #e3e6ec"><div style="max-width:1152px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:24px"><img src="./assets/e106c4359392684e355f622e0d8091b5.png" alt="serseo, marketing digital inteligente" style="height:56px;width:auto"><nav style="display:flex;align-items:center;gap:28px;flex-wrap:wrap;font-size:15px;font-weight:500"><a href="#diagnostico" style="text-decoration:none;color:#3a3a3a">Diagnóstico</a><a href="#propuesta" style="text-decoration:none;color:#3a3a3a">Propuesta</a><img src="./assets/6eba8b3994cef5a25fa72f483bf7b927.png" alt="Google Partner" style="height:56px;width:auto"></nav></div></header>
-<section style="padding:112px 64px 96px;background:#fff7fa"><div style="max-width:1152px;margin:0 auto;display:flex;flex-direction:column;gap:28px"><span style="font-size:14px;font-weight:700;letter-spacing:.12em;color:#C4155A">AUDITORÍA DIGITAL · 11 DIC 2026</span><h1 style="margin:0;font-family:Montserrat,sans-serif;font-size:56px;line-height:1.1;color:#1f1f1f;max-width:860px">Así ve Google a Ascensores Tesla frente a su competencia</h1><p style="margin:0;font-size:20px;line-height:1.6;max-width:720px">Conocer la visibilidad digital de Ascensores Tesla frente a la competencia cuando un cliente potencial busca una empresa.</p><div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center"><a href="#diagnostico" style="background:#C4155A;color:#fff;text-decoration:none;font-weight:700;padding:16px 28px;border-radius:999px;min-height:44px;box-sizing:border-box">Ver el diagnóstico</a><a href="#propuesta" style="color:#C4155A;font-weight:700;text-decoration:none;padding:16px 8px">Ver la propuesta de servicios</a></div><div style="height:6px;width:240px;border-radius:3px;background:linear-gradient(90deg,#E61E6E,#EE563B 60%,#F39200)"></div></div></section>
-<section id="locales" style="background:#fff;padding:96px 64px"><div style="max-width:1152px;margin:0 auto;display:flex;flex-direction:column;gap:40px"><div style="display:flex;flex-direction:column;gap:12px"><span style="font-size:14px;font-weight:700;letter-spacing:.12em;color:#C4155A">BÚSQUEDAS LOCALES EN GOOGLE</span><h2 style="margin:0;font-family:Montserrat,sans-serif;font-size:36px;line-height:1.2;color:#1f1f1f;max-width:760px">Las fichas de Google Maps, sin reseñas, compiten peor</h2></div><div style="display:flex;gap:48px;flex-wrap:wrap"><div style="flex:1.2;min-width:300px;display:flex;flex-direction:column;gap:16px"><p style="margin:0;font-size:16px;line-height:1.6;color:#3a3a3a">Son aquellas búsquedas que aparecen en Google Maps.</p><p style="margin:0;font-size:16px;line-height:1.6;color:#3a3a3a">No todas las delegaciones de Tesla Ascensores tienen ficha de Google Maps.</p><p style="margin:0;font-size:16px;line-height:1.6;color:#3a3a3a">En el caso de la delegación de Gijón, la ficha de Google Maps no tiene ninguna reseña (ni positiva ni negativa), lo que reduce notablemente las posibilidades de que Google la muestre. Una ficha sin reseñas genera menos confianza y compite peor frente a fichas con opiniones.</p></div><div style="flex:1;min-width:300px;background:#fff7fa;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:20px"><h3 style="margin:0;font-family:Montserrat,sans-serif;font-size:19px;color:#1f1f1f">Oportunidades detectadas</h3><div style="display:flex;gap:16px;align-items:flex-start"><span style="flex:none;width:32px;height:32px;border-radius:50%;background:#C4155A;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center">1</span><p style="margin:0;font-size:16px;line-height:1.6;color:#3a3a3a">La implantación de un sistema de solicitud de reseñas positivas, que emplee términos que favorezcan la búsqueda, incrementa notablemente la visibilidad de las fichas de Google Maps en las búsquedas locales.</p></div><div style="display:flex;gap:16px;align-items:flex-start"><span style="flex:none;width:32px;height:32px;border-radius:50%;background:#C4155A;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center">2</span><p style="margin:0;font-size:16px;line-height:1.6;color:#3a3a3a">Ningún competidor local de Tesla Ascensores en Gijón está empleando anuncios de Google en las búsquedas locales, lo que constituye una oportunidad.</p></div></div></div></div></section>
-<section id="canales" style="background:#f6f7fa;padding:96px 64px"><div style="max-width:1152px;margin:0 auto;display:flex;flex-direction:column;gap:40px"><div style="display:flex;flex-direction:column;gap:12px"><span style="font-size:14px;font-weight:700;letter-spacing:.12em;color:#C4155A">WEB, IA Y ANUNCIOS</span><h2 style="margin:0;font-family:Montserrat,sans-serif;font-size:36px;line-height:1.2;color:#1f1f1f;max-width:760px">Tres frentes donde hay margen de mejora</h2></div><div style="display:flex;gap:24px;flex-wrap:wrap"><div style="flex:1;min-width:280px;background:#fff;border:1px solid #e3e6ec;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:14px"><div style="width:40px;height:40px;border-radius:50%;background:linear-gradient(90deg,#E61E6E,#EE563B 60%,#F39200);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center">1</div><h3 style="margin:0;font-family:Montserrat,sans-serif;font-size:21px;color:#1f1f1f">Web de Tesla Ascensores</h3><p style="margin:0;font-size:16px;line-height:1.6;color:#3a3a3a">No hay una página claramente diferenciada de cada delegación: es la misma página copiada para cada una. Repetir el texto cambiando la ciudad aporta poco, y Google lo considera contenido duplicado y no lo posiciona.</p><p style="margin:0;font-size:16px;line-height:1.6;color:#3a3a3a">Se pierde visibilidad y contactos en las búsquedas locales.</p><p style="margin:0;font-size:16px;line-height:1.6;color:#3a3a3a"><b style="color:#C4155A">Propuesta: una página claramente diferenciada por delegación, con contenido distinto en cada una.</b></p></div><div style="flex:1;min-width:280px;background:#fff;border:1px solid #e3e6ec;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:14px"><div style="width:40px;height:40px;border-radius:50%;background:linear-gradient(90deg,#E61E6E,#EE563B 60%,#F39200);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center">2</div><h3 style="margin:0;font-family:Montserrat,sans-serif;font-size:21px;color:#1f1f1f">Búsqueda con IA</h3><p style="margin:0;font-size:16px;line-height:1.6;color:#3a3a3a">Tesla Ascensores no aparece en las recomendaciones que genera la IA.</p><p style="margin:0;font-size:16px;line-height:1.6;color:#3a3a3a">Cada vez más personas piden recomendaciones a asistentes como ChatGPT, por ejemplo «Recomiéndame 5 empresas de ascensores en Gijón», en vez de hacer la clásica búsqueda en Google.</p><p style="margin:0;font-size:16px;line-height:1.6;color:#3a3a3a">OpenAI ha abierto sus propias fichas, equivalentes a las de Google Maps: ChatGPT Business Hub.</p></div><div style="flex:1;min-width:280px;background:#fff;border:1px solid #e3e6ec;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:14px"><div style="width:40px;height:40px;border-radius:50%;background:linear-gradient(90deg,#E61E6E,#EE563B 60%,#F39200);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center">3</div><h3 style="margin:0;font-family:Montserrat,sans-serif;font-size:21px;color:#1f1f1f">Búsqueda patrocinada</h3><p style="margin:0;font-size:16px;line-height:1.6;color:#3a3a3a">Tesla Ascensores no está realizando ninguna campaña de Google Ads para aparecer en las búsquedas.</p><p style="margin:0;font-size:16px;line-height:1.6;color:#3a3a3a">De entre los competidores locales en Gijón, solo uno, Ascensores Dúplex (que no es exclusivamente local), realiza campañas de este tipo.</p><p style="margin:0;font-size:16px;line-height:1.6;color:#3a3a3a"><b style="color:#C4155A">Oportunidad: el nivel de competencia es bajo y el volumen de búsquedas es relativamente pequeño.</b></p></div></div></div></section>
-<section id="diagnostico" style="background:#fff;padding:96px 64px"><div style="max-width:1152px;margin:0 auto;display:flex;flex-direction:column;gap:40px"><div style="display:flex;flex-direction:column;gap:12px"><span style="font-size:14px;font-weight:700;letter-spacing:.12em;color:#C4155A">DIAGNÓSTICO</span><h2 style="margin:0;font-family:Montserrat,sans-serif;font-size:36px;line-height:1.2;color:#1f1f1f;max-width:760px">Qué hemos detectado y dónde está la oportunidad</h2></div><div style="overflow-x:auto"><table style="width:100%;min-width:760px;border-collapse:collapse"><thead><tr><th style="padding:16px 20px;text-align:left;font-size:15px;color:#fff;background:#C4155A;border-radius:12px 0 0 0">Área</th><th style="padding:16px 20px;text-align:left;font-size:15px;color:#fff;background:#C4155A">Situación detectada</th><th style="padding:16px 20px;text-align:left;font-size:15px;color:#fff;background:#C4155A;border-radius:0 12px 0 0">Oportunidad</th></tr></thead><tbody><tr><td style="padding:18px 20px;vertical-align:top;font-size:15px;line-height:1.55;color:#3a3a3a;border-bottom:1px solid #e3e6ec;font-weight:700;color:#C4155A;width:22%">Google Maps</td><td style="padding:18px 20px;vertical-align:top;font-size:15px;line-height:1.55;color:#3a3a3a;border-bottom:1px solid #e3e6ec;width:42%">No todas las delegaciones tienen ficha. La de Gijón no tiene ninguna reseña.</td><td style="padding:18px 20px;vertical-align:top;font-size:15px;line-height:1.55;color:#3a3a3a;border-bottom:1px solid #e3e6ec">Completar las fichas e implantar una política de obtención de reseñas.</td></tr><tr><td style="padding:18px 20px;vertical-align:top;font-size:15px;line-height:1.55;color:#3a3a3a;border-bottom:1px solid #e3e6ec;font-weight:700;color:#C4155A;width:22%">Anuncios en Google</td><td style="padding:18px 20px;vertical-align:top;font-size:15px;line-height:1.55;color:#3a3a3a;border-bottom:1px solid #e3e6ec;width:42%">No detectamos campañas de Tesla. En Gijón solo vimos anuncios de Ascensores Dúplex, que no es una empresa exclusivamente local.</td><td style="padding:18px 20px;vertical-align:top;font-size:15px;line-height:1.55;color:#3a3a3a;border-bottom:1px solid #e3e6ec">Entrar con poca competencia, en un mercado con un volumen de búsquedas relativamente bajo.</td></tr><tr><td style="padding:18px 20px;vertical-align:top;font-size:15px;line-height:1.55;color:#3a3a3a;border-bottom:1px solid #e3e6ec;font-weight:700;color:#C4155A;width:22%">Web</td><td style="padding:18px 20px;vertical-align:top;font-size:15px;line-height:1.55;color:#3a3a3a;border-bottom:1px solid #e3e6ec;width:42%">Las páginas de mantenimiento por delegación no están enlazadas en portada y son todas iguales.</td><td style="padding:18px 20px;vertical-align:top;font-size:15px;line-height:1.55;color:#3a3a3a;border-bottom:1px solid #e3e6ec">Captar búsquedas locales y medir los contactos de cada zona.</td></tr><tr><td style="padding:18px 20px;vertical-align:top;font-size:15px;line-height:1.55;color:#3a3a3a;border-bottom:1px solid #e3e6ec;font-weight:700;color:#C4155A;width:22%">Búsquedas con IA</td><td style="padding:18px 20px;vertical-align:top;font-size:15px;line-height:1.55;color:#3a3a3a;border-bottom:1px solid #e3e6ec;width:42%">Sin reseñas en Gijón, Tesla ofrece pocas señales para ser recomendada por una IA.</td><td style="padding:18px 20px;vertical-align:top;font-size:15px;line-height:1.55;color:#3a3a3a;border-bottom:1px solid #e3e6ec">Mejorar la información pública que los asistentes pueden consultar.</td></tr></tbody></table></div></div></section>
-<section id="propuesta" style="background:#fff7fa;padding:96px 64px"><div style="max-width:1152px;margin:0 auto;display:flex;flex-direction:column;gap:40px"><div style="display:flex;flex-direction:column;gap:12px"><span style="font-size:14px;font-weight:700;letter-spacing:.12em;color:#C4155A">PROPUESTA DE SERVICIOS</span><h2 style="margin:0;font-family:Montserrat,sans-serif;font-size:36px;line-height:1.2;color:#1f1f1f;max-width:760px">Cómo ponemos a Tesla Ascensores delante de sus clientes</h2></div><div style="display:flex;gap:24px;flex-wrap:wrap"><div style="flex:1;min-width:280px;background:#fff;border:1px solid #e3e6ec;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:14px;justify-content:space-between"><div style="display:flex;flex-direction:column;gap:12px"><h3 style="margin:0;font-family:Montserrat,sans-serif;font-size:21px;color:#1f1f1f">Gestión de Google Ads (Gijón)</h3><p style="margin:0;font-size:16px;line-height:1.6;color:#3a3a3a">Palabras clave, anuncios, medición de llamadas y formularios, optimización e informe mensual (no incluye inversión publicitaria).</p></div><div style="font-family:Montserrat,sans-serif;font-size:32px;font-weight:700;color:#B35F00">295 € al mes*</div></div><div style="flex:1;min-width:280px;background:#fff;border:1px solid #e3e6ec;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:14px;justify-content:space-between"><div style="display:flex;flex-direction:column;gap:12px"><h3 style="margin:0;font-family:Montserrat,sans-serif;font-size:21px;color:#1f1f1f">Páginas por delegación</h3><p style="margin:0;font-size:16px;line-height:1.6;color:#3a3a3a">Una página diferenciada por cada delegación dentro de la web de Tesla.</p></div><div style="font-family:Montserrat,sans-serif;font-size:32px;font-weight:700;color:#B35F00">595 €*</div></div><div style="flex:1;min-width:280px;background:#fff;border:1px solid #e3e6ec;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:14px;justify-content:space-between"><div style="display:flex;flex-direction:column;gap:12px"><h3 style="margin:0;font-family:Montserrat,sans-serif;font-size:21px;color:#1f1f1f">Apertura de fichas de ChatGPT Business Hub</h3><p style="margin:0;font-size:16px;line-height:1.6;color:#3a3a3a">Verificación de cada una de las fichas creadas.</p></div><div style="font-family:Montserrat,sans-serif;font-size:32px;font-weight:700;color:#B35F00">90 €/ficha*</div></div></div><p style="margin:0;font-size:14px;color:#5a5a5a">* Los precios no incluyen IVA.</p></div></section>
-<section style="background:#1f1f1f;padding:88px 64px"><div style="max-width:1152px;margin:0 auto;display:flex;flex-direction:column;gap:24px;align-items:flex-start"><h2 style="margin:0;font-family:Montserrat,sans-serif;font-size:36px;line-height:1.2;color:#fff;max-width:720px">¿Hablamos de cómo mejorar la visibilidad de Tesla Ascensores?</h2><a href="mailto:pedro.mendez@serseo.es" style="background:#fff;color:#8f0f42;text-decoration:none;font-weight:700;padding:16px 28px;border-radius:999px;min-height:44px;box-sizing:border-box">Escribir a pedro.mendez@serseo.es</a><p style="margin:0;font-size:16px;color:#e8e8e8">Marketing Digital · 622 589 361 · <a href="https://www.serseo.es" style="color:#ffb3cf">www.serseo.es</a></p></div></section>
+<script>document.documentElement.classList.add('js')</script>
+<div class="bar" id="bar"></div>
+<div class="wrap"><header><img class="lg" src="assets/serseo-logo.png" alt="serseo, marketing digital inteligente"><div class="gchip"><img src="assets/google-partner.png" alt="Google Partner"></div></header><div class="gl"></div></div>
+
+<main>
+<div class="hero"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i>
+<div class="wrap">
+<div class="meta rv"><span><b>Cliente:</b> Ascensores Tesla</span><span><b>Fecha:</b> 11 dic 2026</span><span><b>Servicio:</b> Auditoría digital</span></div>
+<div class="gl"></div>
+<h1 id="t">Auditoría digital · Ascensores Tesla</h1>
+<h2 class="rv">Objetivo</h2>
+<p class="lead rv" style="--d:.1">Conocer la <b>visibilidad digital de Ascensores Tesla</b> frente a la competencia <b>cuando un cliente potencial busca una empresa</b>.</p>
+<div class="stats">
+<div class="st rv" style="--d:.1"><b>0</b><span>reseñas en la ficha de Gijón</span></div>
+<div class="st rv" style="--d:.2"><b data-n="1">0</b><span>competidor con anuncios en Gijón</span></div>
+<div class="st rv" style="--d:.3"><b data-n="4">0</b><span>áreas analizadas</span></div>
+<div class="st rv" style="--d:.4"><b data-n="3">0</b><span>servicios propuestos</span></div>
+</div></div></div>
+<div class="tick" aria-hidden="true"><div>GOOGLE MAPS · RESEÑAS · GOOGLE ADS · BÚSQUEDA CON IA · CHATGPT BUSINESS HUB · WEB POR DELEGACIÓN · GOOGLE MAPS · RESEÑAS · GOOGLE ADS · BÚSQUEDA CON IA · CHATGPT BUSINESS HUB · WEB POR DELEGACIÓN · </div><div>GOOGLE MAPS · RESEÑAS · GOOGLE ADS · BÚSQUEDA CON IA · CHATGPT BUSINESS HUB · WEB POR DELEGACIÓN · GOOGLE MAPS · RESEÑAS · GOOGLE ADS · BÚSQUEDA CON IA · CHATGPT BUSINESS HUB · WEB POR DELEGACIÓN · </div></div>
+
+<section class="s"><div class="wrap">
+<h2 class="rv">Búsquedas locales en Google</h2>
+<div class="card rv"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="dr" pathLength="1" d="M32 58C20 44 12 35 12 25a20 20 0 0 1 40 0c0 10-8 19-20 33z"/><circle class="dr" pathLength="1" cx="32" cy="25" r="7"/></svg><div><h3>Fichas de Google Maps</h3><p>Son aquellas búsquedas que aparecen en Google Maps.</p><p>No todas las delegaciones de Tesla Ascensores tienen ficha de Google Maps.</p><p>En el caso de la delegación de Gijón, la ficha de Google Maps no tiene ninguna reseña (ni positiva ni negativa), lo que reduce notablemente las posibilidades de que Google la muestre. Una ficha sin reseñas genera menos confianza y compite peor frente a fichas con opiniones.</p></div></div>
+<div class="ops"><h2 class="rv">Oportunidades detectadas en búsquedas locales</h2>
+<div class="op rv"><span class="bd">1</span><p style="margin:0">La implantación de un sistema de solicitud de reseñas positivas, que emplee términos que favorezcan la búsqueda, incrementa notablemente la visibilidad de las fichas de Google Maps en las búsquedas locales.</p></div>
+<div class="op rv" style="--d:.15"><span class="bd" style="--d:.15">2</span><p style="margin:0">Ningún competidor local de Tesla Ascensores en Gijón está empleando anuncios de Google en las búsquedas locales, lo que constituye una oportunidad.</p></div></div>
+</div></section>
+
+<section class="s" style="background:var(--tint)"><div class="wrap">
+<h2 class="rv">Web y búsqueda con IA</h2>
+<div class="tabs rv" role="tablist" aria-label="Web, IA y anuncios">
+<button class="tab" role="tab" id="tb0" aria-selected="true" aria-controls="pn">Web de Tesla Ascensores</button>
+<button class="tab" role="tab" id="tb1" aria-selected="false" tabindex="-1" aria-controls="pn">Búsqueda con IA</button>
+<button class="tab" role="tab" id="tb2" aria-selected="false" tabindex="-1" aria-controls="pn">Búsqueda patrocinada</button></div>
+<div class="card panel" id="pn" role="tabpanel" aria-labelledby="tb0"></div>
+</div></section>
+
+<section class="s"><div class="wrap">
+<h2 class="rv">Diagnóstico</h2>
+<div class="tb rv">
+<div class="h">Área</div><div class="h">Situación detectada</div><div class="h">Oportunidad</div>
+<div class="row"><div class="a">Google Maps</div><div class="b c">No todas las delegaciones tienen ficha. La de Gijón no tiene ninguna reseña.</div><div class="c">Completar las fichas e implantar una política de obtención de reseñas.</div></div>
+<div class="row"><div class="a">Anuncios en Google</div><div class="b c">No detectamos campañas de Tesla. En Gijón solo vimos anuncios de Ascensores Dúplex, que no es una empresa exclusivamente local.</div><div class="c">Entrar con poca competencia, en un mercado con un volumen de búsquedas relativamente bajo.</div></div>
+<div class="row"><div class="a">Web</div><div class="b c">Las páginas de mantenimiento por delegación no están enlazadas en portada y son todas iguales.</div><div class="c">Captar búsquedas locales y medir los contactos de cada zona.</div></div>
+<div class="row"><div class="a">Búsquedas con IA</div><div class="b c">Sin reseñas en Gijón, Tesla ofrece pocas señales para ser recomendada por una IA.</div><div class="c">Mejorar la información pública que los asistentes pueden consultar.</div></div>
+</div></div></section>
+
+<section class="s" style="background:var(--tint)" id="propuesta"><div class="wrap">
+<h2 class="rv">Propuesta de servicios</h2>
+<p class="rv" style="margin:-8px 0 24px;color:var(--mut)">Pulsa en los servicios que te interesen y verás la estimación al instante.</p>
+<div class="svs">
+<div class="sw rv"><button class="sv" id="s0" aria-pressed="true"><span class="ck" aria-hidden="true">✓</span><b>Gestión de Google Ads (Gijón)</b><span>Palabras clave, anuncios, medición de llamadas y formularios, optimización e informe mensual (no incluye inversión publicitaria).</span><span class="p">295 € al mes*</span></button></div>
+<div class="sw rv" style="--d:.12"><button class="sv" id="s1" aria-pressed="false"><span class="ck" aria-hidden="true">✓</span><b>Páginas por delegación</b><span>Una página diferenciada por cada delegación dentro de la web de Tesla.</span><span class="p">595 €*</span></button></div>
+<div class="sw rv" style="--d:.24"><button class="sv" id="s2" aria-pressed="false"><span class="ck" aria-hidden="true">✓</span><b>Apertura de fichas de ChatGPT Business Hub</b><span>Verificación de cada una de las fichas creadas.</span><span class="p">90 €/ficha*</span></button><div class="step" id="stp" hidden><span>Fichas:</span><button id="mn" aria-label="Menos fichas">−</button><b id="nn" aria-live="polite">1</b><button id="pl" aria-label="Más fichas">+</button></div></div>
 </div>
+<div class="est rv"><div><small>TU ESTIMACIÓN</small><small>Precios sin IVA</small></div><div><small>Cuota mensual</small><span class="n" id="m">0 €</span></div><div><small>Pago único</small><span class="n" id="o">0 €</span></div><a class="btn" id="mail" href="mailto:pedro.mendez@serseo.es">Aceptar propuesta</a></div>
+<p class="note">* Los precios no incluyen IVA. La inversión publicitaria en Google Ads no está incluida.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div class="gl"></div><p><span style="color:var(--pt)">Marketing Digital</span> · <a href="mailto:pedro.mendez@serseo.es" style="color:var(--ot)">pedro.mendez@serseo.es</a> · <a href="tel:+34622589361" style="color:var(--pt)">622 589 361</a> · <a href="https://www.serseo.es" style="color:var(--ot)">www.serseo.es</a></p></div></footer>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const t=$('#t');t.innerHTML=t.textContent.trim().split(/\s+/).map((w,i)=>`<span class="w"><i style="--i:${i}">${w}</i></span>`).join('');
+const eur=v=>v.toLocaleString('es-ES')+' €';
+function tween(el,to){const from=+el.dataset.v||0;el.dataset.v=to;if(red){el.textContent=eur(to);return}const t0=performance.now();(function f(n){const k=Math.min(1,(n-t0)/700),e=1-Math.pow(1-k,3);el.textContent=eur(Math.round(from+(to-from)*e));if(k<1)requestAnimationFrame(f)})(t0)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);if(e.target.dataset.n){const to=+e.target.dataset.n,t0=performance.now();(function f(n){const k=Math.min(1,(n-t0)/1200);e.target.textContent=Math.round(to*k);if(k<1)requestAnimationFrame(f)})(t0)}}),{threshold:.15});
+$$('.rv,.gl,.card,.ops,h1,[data-n]').forEach(x=>io.observe(x));
+const bar=$('#bar');addEventListener('scroll',()=>{const h=document.documentElement;bar.style.transform=`scaleX(${scrollY/Math.max(1,h.scrollHeight-innerHeight)})`},{passive:true});
+const ic={w:'<svg viewBox="0 0 64 64" aria-hidden="true"><rect class="dr" pathLength="1" x="6" y="10" width="52" height="44" rx="6"/><path class="dr" pathLength="1" d="M6 22h52M38 31h14M38 38h14M38 45h9"/><rect class="dr" pathLength="1" x="14" y="30" width="16" height="16" rx="2"/></svg>',
+a:'<svg viewBox="0 0 64 64" aria-hidden="true"><path class="dr" pathLength="1" d="M12 12h40a6 6 0 0 1 6 6v18a6 6 0 0 1-6 6H32L20 54V42h-8a6 6 0 0 1-6-6V18a6 6 0 0 1 6-6z"/><path class="dr" pathLength="1" d="M38 19l2.6 6.4L47 28l-6.400 2.600L38 37l-2.600-6.400L29 28l6.400-2.600z"/></svg>',
+m:'<svg viewBox="0 0 64 64" aria-hidden="true"><path class="dr" pathLength="1" d="M10 26v14h10l22 14V12L20 26z"/><path class="dr" pathLength="1" d="M48 24c4 4 4 12 0 16M54 17c7 8 7 22 0 30"/></svg>'};
+const P=[[ic.w,'Web de Tesla Ascensores','<p>Actualmente, dentro de la página de Tesla Ascensores, no se incluye una página claramente diferenciada de cada delegación: es la misma página copiada para cada delegación. Repetir el texto cambiando la ciudad aporta poco, y Google lo considera contenido duplicado y no lo posiciona.</p><p>Esto implica que se pierde visibilidad y contactos en las búsquedas locales.</p><p><span class="pk">Propuesta para la web:</span> creación de una página claramente diferenciada de cada delegación. El contenido debe ser distinto en cada una.</p>'],
+[ic.a,'Búsqueda con IA','<p>Actualmente Tesla Ascensores no aparece dentro de las recomendaciones de búsqueda que genera la IA.</p><p><span class="pk">Oportunidad:</span> cada vez más personas piden recomendaciones a asistentes como ChatGPT, por ejemplo «Recomiéndame 5 empresas de ascensores en Gijón», en vez de hacer la clásica búsqueda en Google.</p><p>Recientemente, OpenAI (la creadora de ChatGPT) ha abierto sus propias fichas, equivalentes a las fichas de Google Maps, llamadas <b>ChatGPT Business Hub</b>.</p>'],
+[ic.m,'Búsqueda patrocinada','<p>Actualmente Tesla Ascensores no está realizando ninguna campaña de Google Ads para aparecer en las búsquedas.</p><p>De entre todos los competidores locales de Tesla Ascensores en Gijón, solo uno, Ascensores Dúplex (que no es exclusivamente local), realiza campañas de este tipo.</p><p><span class="pk">Oportunidad:</span> el nivel de competencia es bajo y el volumen de búsquedas es relativamente pequeño.</p>']];
+const tabs=$$('.tab'),pn=$('#pn');
+function show(i,f){tabs.forEach((b,j)=>{b.setAttribute('aria-selected',j==i);b.tabIndex=j==i?0:-1});pn.setAttribute('aria-labelledby','tb'+i);const c=pn.cloneNode(false);pn.innerHTML=P[i][0]+'<div><h3>'+P[i][1]+'</h3>'+P[i][2]+'</div>';pn.classList.remove('panel');void pn.offsetWidth;pn.classList.add('panel','in');if(f)tabs[i].focus()}
+tabs.forEach((b,i)=>{b.onclick=()=>show(i);b.onkeydown=e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();show((i+k+3)%3,1)}}});show(0);
+const S={0:1,1:0,2:0},price=[295,595,90];let n=1;
+function calc(){const m=S[0]?295:0,o=(S[1]?595:0)+(S[2]?90*n:0);tween($('#m'),m);tween($('#o'),o);
+$('#stp').hidden=!S[2];$('#nn').textContent=n;
+const sel=['Gestión de Google Ads (Gijón)','Páginas por delegación','Fichas de ChatGPT Business Hub ('+n+')'].filter((_,i)=>S[i]);
+$('#mail').href='mailto:pedro.mendez@serseo.es?subject='+encodeURIComponent('Propuesta Serseo · Ascensores Tesla')+'&body='+encodeURIComponent('Hola Pedro, acepto la propuesta con estos servicios: '+(sel.join(', ')||'(sin seleccionar)')+'. Cuota mensual: '+eur(m)+' + IVA. Pago único: '+eur(o)+' + IVA.')}
+[0,1,2].forEach(i=>{const b=$('#s'+i);b.onclick=()=>{S[i]=S[i]?0:1;b.setAttribute('aria-pressed',!!S[i]);calc()}});
+$('#mn').onclick=()=>{n=Math.max(1,n-1);calc()};$('#pl').onclick=()=>{n=Math.min(20,n+1);calc()};calc();
+</script>
 </body>
 </html>
